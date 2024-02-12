@@ -1,12 +1,12 @@
-Welcome to the bashgame wiki!
+## Function: makeCamp
 
-<br>
+Each tile is represented by an associative array;  attributes can be accessed by each tile's keys. For example, each tile may have keys for [name], [type], [icon], [xpos], etc. 
 
-### Function: drawWindow
+A border area equal to the view range is used to stop improper scrolling/ repeating.
+
+## Function: drawWindow
 
 Rather than drawing the whole map, this function defines and draws an area around a center (the player). 
-
-
 
 Nested loops iterate through a range of indices; for each Y position, do for each X position. The terminal draws each line (a row) as a series of characters (a column). An "X" value is equal to +/-1 in a grid of consecutive numbers. A "Y" value is equal +/-YPOS * XDIM.
 
