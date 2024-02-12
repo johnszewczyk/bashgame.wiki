@@ -4,6 +4,7 @@ Each tile is represented by an associative array;  attributes can be accessed by
 
 A border area equal to the view range is used to stop improper scrolling/ repeating.
 
+<br><br>
 ## Function: drawWindow
 
 Rather than drawing the whole map, this function defines and draws an area around a center (the player). 
